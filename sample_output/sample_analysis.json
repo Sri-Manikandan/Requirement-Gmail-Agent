@@ -1,0 +1,33 @@
+{
+  "functional_requirements": [
+    "Employees can log in using corporate email credentials",
+    "Portal displays leave balance, payslips, and attendance history per employee",
+    "Managers can view, approve, or reject leave requests via a dedicated dashboard",
+    "System sends automated email notifications on leave request status changes"
+  ],
+  "non_functional_requirements": [
+    "System must support 500 concurrent users without degradation",
+    "All data must be encrypted at rest and in transit (TLS + AES-256)",
+    "System availability must meet 99.5% uptime SLA",
+    "Project delivery within 3 months from kickoff"
+  ],
+  "risks": [
+    "Corporate email integration (SSO/LDAP) may introduce authentication complexity",
+    "3-month timeline is aggressive for a portal with real-time notifications and role-based access",
+    "Data encryption requirements may impact query performance at scale",
+    "No mention of mobile support — scope may expand after initial delivery"
+  ],
+  "assumptions": [
+    "Authentication uses existing corporate SSO or LDAP directory",
+    "Email notifications use the company's existing SMTP infrastructure",
+    "Leave policy rules (types, accrual, carry-over) are already defined by HR",
+    "Client will provide test data and user accounts for UAT"
+  ],
+  "questions_to_client": [
+    "Should authentication integrate with an existing SSO provider (e.g., Okta, Azure AD)?",
+    "What leave types need to be supported (annual, sick, maternity, etc.)?",
+    "Is mobile browser support required, or desktop-only?",
+    "Who is responsible for hosting and infrastructure — client IT or a cloud provider?",
+    "Are there specific compliance requirements (GDPR, local labor law) for storing HR data?"
+  ]
+}

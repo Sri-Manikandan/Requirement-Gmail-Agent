@@ -1,0 +1,20 @@
+Subject: Web Portal Development Requirement
+
+Hi Team,
+
+We need a web portal for our internal HR department. Here are the key requirements:
+
+1. Employees should be able to log in using their corporate email.
+2. The portal must display leave balance, payslips, and attendance history.
+3. Managers need a dashboard to approve or reject leave requests.
+4. The system should send email notifications when a leave request changes status.
+5. The portal should support 500 concurrent users.
+6. All data must be encrypted at rest and in transit.
+7. The system should be available 99.5% of the time.
+8. We expect the project to be completed within 3 months.
+
+Please review and let us know if you have any questions.
+
+Best regards,
+Sarah Johnson
+Head of HR Operations
